@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>เอื้อสกุล วรรณสาร (Aueasakun Wannasan) — Portfolio</title>
+    <meta name="description"
+        content="แฟ้มสะสมผลงานและประวัติวิศวกรเมคคาทรอนิกส์และหุ่นยนต์ — เอื้อสกุล วรรณสาร (Aueasakun Wannasan) คุณวุฒิวิชาชีพหุ่นยนต์และระบบอัตโนมัติ IIoT, PLC, SolidWorks และงานทดสอบอิเล็กทรอนิกส์" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&family=Sarabun:wght@400;500;600;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="container nav-inner">
+            <a href="#top" class="brand">
+                <span class="brand-badge" id="brandInitials">AW</span>
+                <span class="brand-text">
+                    <strong id="brandName">เอื้อสกุล วรรณสาร</strong>
+                    <small data-i18n="navSubtitle">Mechatronics &amp; Robotics Portfolio</small>
+                </span>
+            </a>
+
+            <nav class="nav-links" aria-label="Primary Navigation">
+                <a href="#projects" data-i18n="navProjects">ผลงาน</a>
+                <a href="#experience" data-i18n="navExperience">ประสบการณ์ &amp; การศึกษา</a>
+                <a href="#credentials" data-i18n="navCredentials">ฝึกอบรม &amp; คุณวุฒิ</a>
+                <a href="#skills" data-i18n="navSkills">ทักษะ</a>
+                <a href="#contact" data-i18n="navContact">ติดต่อ</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="icon-btn" id="langToggle" type="button" title="Switch Language">EN</button>
+                <button class="icon-btn" id="themeToggle" type="button" title="Toggle Dark Mode"
+                    aria-label="Toggle theme">
+                    <svg id="themeIconSun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="5" />
+                        <path
+                            d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" />
+                    </svg>
+                    <svg id="themeIconMoon" class="hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="top">
+        <!-- Hero -->
+        <section class="hero">
+            <div class="hero-grid-bg" aria-hidden="true"></div>
+            <div class="container hero-inner">
+                <div class="hero-content">
+                    <div class="status-pill">
+                        <span class="status-dot"></span>
+                        <span id="availabilityText">พร้อมเริ่มงานทันที</span>
+                    </div>
+                    <h1 class="hero-title" id="heroName">เอื้อสกุล วรรณสาร</h1>
+                    <div class="hero-subname" id="heroSubName">Aueasakun Wannasan</div>
+                    <p class="hero-role" id="heroRole">วิศวกรเมคคาทรอนิกส์และหุ่นยนต์</p>
+                    <p class="hero-tagline" id="heroTagline"></p>
+
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary" data-i18n="heroBtnProjects">ชมผลงานทั้งหมด</a>
+                        <a href="#credentials" class="btn btn-outline" data-i18n="heroBtnCreds">คุณวุฒิ &amp;
+                            การฝึกอบรม</a>
+                        <a href="#contact" class="btn btn-ghost" data-i18n="heroBtnContact">ช่องทางติดต่อ</a>
+                    </div>
+
+                    <div class="hero-meta">
+                        <span id="heroLocation"></span>
+                        <span>•</span>
+                        <a id="heroPhoneLink" href="tel:0947185893">094-718-5893</a>
+                        <span>•</span>
+                        <a id="heroEmailLink" href="mailto:aue142loei@gmail.com">aue142loei@gmail.com</a>
+                    </div>
+                </div>
+
+                <aside class="hero-card">
+                    <div class="hero-card-header">
+                        <div>
+                            <span class="mono-label" data-i18n="heroCardLabel">ENGINEER SNAPSHOT</span>
+                            <h2 class="hero-card-title" data-i18n="heroCardTitle">ข้อมูลสรุปความเชี่ยวชาญ</h2>
+                        </div>
+                        <span class="chip" data-i18n="heroCardChip">B.Eng. Mechatronics</span>
+                    </div>
+
+                    <div class="snapshot-certs" id="heroSnapshotCerts"></div>
+
+                    <div class="hero-bio-mini" id="heroBioMini"></div>
+
+                    <div class="snapshot-quick-grid">
+                        <div class="snapshot-pill">
+                            <small data-i18n="snapEduLabel">วุฒิการศึกษา</small>
+                            <strong data-i18n="snapEduVal">วศ.บ. เมคคาทรอนิกส์</strong>
+                        </div>
+                        <div class="snapshot-pill">
+                            <small data-i18n="snapDiagLabel">ตรวจวัดเครื่องจักร</small>
+                            <strong>Alignment • Vibration • Balance</strong>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <!-- Highlights -->
+        <section class="highlights">
+            <div class="container">
+                <div class="highlights-grid" id="highlightsGrid"></div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" class="section">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <span class="section-kicker" data-i18n="projectsKicker">ENGINEERING PORTFOLIO</span>
+                        <h2 class="section-title" data-i18n="projectsTitle">ผลงานและโครงงานวิศวกรรม</h2>
+                        <p class="section-desc" data-i18n="projectsDesc">คลิกที่แต่ละการ์ดเพื่อดูรายละเอียดทางเทคนิค
+                            บทบาทหน้าที่
+                            ภาพผลงานแยกตามส่วนงาน และเทคโนโลยีที่ใช้</p>
+                    </div>
+                    <div class="filter-bar" id="filterBar" role="tablist"></div>
+                </div>
+
+                <div class="projects-grid" id="projectsGrid"></div>
+            </div>
+        </section>
+
+        <!-- Experience & Education -->
+        <section id="experience" class="section section-alt">
+            <div class="container two-col-layout">
+                <div>
+                    <span class="section-kicker" data-i18n="expKicker">EXPERIENCE</span>
+                    <h2 class="section-title" data-i18n="expTitle">ประสบการณ์ฝึกงาน</h2>
+                    <div class="timeline" id="experienceList"></div>
+                </div>
+
+                <div>
+                    <span class="section-kicker" data-i18n="eduKicker">EDUCATION</span>
+                    <h2 class="section-title" data-i18n="eduTitle">ข้อมูลการศึกษา</h2>
+                    <div class="edu-stack" id="educationList"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Credentials: Certifications & Training -->
+        <section id="credentials" class="section">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <span class="section-kicker" data-i18n="credKicker">CERTIFICATIONS &amp; TRAINING</span>
+                        <h2 class="section-title" data-i18n="credTitle">คุณวุฒิวิชาชีพและข้อมูลฝึกอบรม</h2>
+                        <p class="section-desc" data-i18n="credDesc">การรับรองมาตรฐานวิชาชีพด้านหุ่นยนต์และระบบอัตโนมัติ
+                            รวมถึงหลักสูตรอบรมเฉพาะทาง</p>
+                    </div>
+                </div>
+
+                <div class="cred-layout">
+                    <div>
+                        <h3 class="sub-section-title" data-i18n="certSubTitle">คุณวุฒิวิชาชีพ</h3>
+                        <p class="sub-section-hint" data-i18n="certHint">คลิกที่การ์ดเพื่อดูเลขที่หนังสือรับรองและ QR
+                            ตรวจสอบ</p>
+                        <div class="cert-stack" id="certificationsList"></div>
+                    </div>
+
+                    <div>
+                        <h3 class="sub-section-title" data-i18n="trainSubTitle">ข้อมูลฝึกอบรม</h3>
+                        <p class="sub-section-hint" data-i18n="trainHint">คลิกที่แต่ละหลักสูตรเพื่อเปิดดูใบเซอร์ /
+                            วุฒิบัตร</p>
+                        <div class="train-stack" id="trainingsList"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="section section-alt">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <span class="section-kicker" data-i18n="skillsKicker">SKILLS &amp; PROFICIENCY</span>
+                        <h2 class="section-title" data-i18n="skillsTitle">ข้อมูลทักษะและความสามารถทางเทคนิค</h2>
+                    </div>
+                </div>
+
+                <div class="proficiency-grid" id="proficiencyGrid"></div>
+
+                <h3 class="sub-section-title tech-stack-heading" data-i18n="techStackTitle">เครื่องมือ ฮาร์ดแวร์
+                    และซอฟต์แวร์ที่ใช้งาน</h3>
+                <div class="skills-grid" id="skillsGrid"></div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="contact-card">
+                    <div>
+                        <span class="section-kicker" data-i18n="contactKicker">CONTACT</span>
+                        <h2 class="section-title" data-i18n="contactTitle">ข้อมูลติดต่อ</h2>
+                        <p class="section-desc" id="contactAddressText">74 ม.1 ตำบลอาฮี อำเภอท่าลี่ จังหวัดเลย 42140</p>
+                    </div>
+                    <div class="contact-actions">
+                        <a class="contact-pill" href="tel:0947185893">
+                            <strong>Tel:</strong> 094-718-5893
+                        </a>
+                        <a class="contact-pill" href="mailto:aue142loei@gmail.com">
+                            <strong>Email:</strong> aue142loei@gmail.com
+                        </a>
+                        <button type="button" class="btn btn-outline btn-sm" id="copyContactBtn"
+                            data-i18n="copyEmailBtn">คัดลอกอีเมล</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <span>© <span id="footerYear"></span> <span id="footerOwner">เอื้อสกุล วรรณสาร (Aueasakun Wannasan)</span> —
+                Mechatronics &amp; Robotics Portfolio</span>
+            <span id="toastMsg" class="toast hidden"></span>
+        </div>
+    </footer>
+
+    <!-- Project Detail Modal -->
+    <div class="modal-backdrop hidden" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-card modal-card-wide">
+            <button class="modal-close" id="modalCloseBtn" type="button" aria-label="Close">×</button>
+            <div class="modal-visual" id="modalVisual"></div>
+            <div class="modal-body">
+                <span class="chip" id="modalLevel"></span>
+                <h3 id="modalTitle" class="modal-title"></h3>
+                <p id="modalSummary" class="modal-summary"></p>
+                <div class="modal-role-box hidden" id="modalRoleBox">
+                    <div class="modal-role-label" data-i18n="modalRoleHeading">บทบาทและหน้าที่รับผิดชอบ</div>
+                    <div class="modal-role-text" id="modalRoleText"></div>
+                </div>
+                <div class="modal-metrics" id="modalMetrics"></div>
+                <h4 class="modal-subhead" data-i18n="modalDetailsHeading">รายละเอียดการดำเนินงาน</h4>
+                <ul class="modal-list" id="modalDetails"></ul>
+                <div class="modal-gallery-section hidden" id="modalGallerySection">
+                    <h4 class="modal-subhead" data-i18n="modalGalleryHeading">ภาพผลงานแยกตามส่วนการทำงาน</h4>
+                    <div class="modal-gallery-grid" id="modalGalleryGrid"></div>
+                </div>
+                <div class="modal-note-box hidden" id="modalNoPhotoNote"></div>
+                <div class="modal-tags" id="modalTags"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Certificate Viewer Modal -->
+    <div class="modal-backdrop hidden" id="certModal" role="dialog" aria-modal="true" aria-labelledby="certModalTitle">
+        <div class="modal-card modal-card-cert">
+            <button class="modal-close" id="certModalCloseBtn" type="button" aria-label="Close">×</button>
+            <div class="cert-modal-header">
+                <span class="chip" id="certModalType"></span>
+                <h3 id="certModalTitle" class="modal-title"></h3>
+                <p id="certModalIssuer" class="cert-modal-issuer"></p>
+                <div class="cert-modal-meta" id="certModalMeta"></div>
+                <div class="cert-modal-actions hidden" id="certModalActions">
+                    <a id="certPdfOpenBtn" class="btn btn-primary btn-sm" href="#" target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                            <polyline points="15 3 21 3 21 9" />
+                            <line x1="10" y1="14" x2="21" y2="3" />
+                        </svg>
+                        <span data-i18n="openPdfBtn">เปิดไฟล์ PDF ต้นฉบับ</span>
+                    </a>
+                    <a id="certPdfDownloadBtn" class="btn btn-outline btn-sm" href="#" download>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                            <polyline points="7 10 12 15 17 10" />
+                            <line x1="12" y1="15" x2="12" y2="3" />
+                        </svg>
+                        <span data-i18n="downloadPdfBtn">ดาวน์โหลด PDF</span>
+                    </a>
+                </div>
+            </div>
+            <div class="cert-modal-pages" id="certModalPages"></div>
+        </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
