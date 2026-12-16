@@ -236,7 +236,7 @@ window.PORTFOLIO_DATA = {
                 { labelTh: "ระยะเวลา", labelEn: "Duration", valueTh: "8 เดือน", valueEn: "8 Months" }
             ],
             detailsTh: [
-                "ช่วยวิศวกรทดสอบการทำงานของชุดจ่ายไฟ (PSU) และชิ้นส่วน CBU ตามขั้นตอนมาตรฐาน",
+                "ช่วยวิศวกรทดสอบการทำงานของชุดจ่ายไฟ PSU (Power supply unit) และ CBU (capacitor bank unit) ตามขั้นตอนมาตรฐาน",
                 "ตรวจวัดค่าจากเซนเซอร์ จดบันทึกข้อมูลการทดสอบอย่างเป็นระบบ และตรวจสอบความสมบูรณ์ของสัญญาณ"
             ],
             detailsEn: [
